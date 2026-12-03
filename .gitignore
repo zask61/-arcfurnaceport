@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Minecraft dev run directory
+run/
+run-*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local jars used only for compiling (not distributed)
+libs/*.jar

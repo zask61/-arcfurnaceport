@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "ISI",
+    "IHI",
+    "IRI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:hopper" },
+    "R": { "item": "minecraft:redstone" },
+    "H": { "item": "minecraft:iron_block" }
+  },
+  "result": {
+    "id": "arcfurnaceport:electrode_port",
+    "count": 1
+  }
+}

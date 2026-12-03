@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        // ModDevGradle 在本仓库；国内连不上时请自备代理
+        maven { url = 'https://maven.neoforged.net/releases' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}
+
+rootProject.name = 'arcfurnaceport'

@@ -1,0 +1,9 @@
+{
+  "block.arcfurnaceport.electrode_port": "电弧炉电极输入口",
+
+  "chat.arcfurnaceport.stored": "已放入电极，缓冲区现有 %s 根",
+  "chat.arcfurnaceport.bufferfull": "缓冲区满了",
+  "chat.arcfurnaceport.status": "缓冲电极 %s 根 / 电弧炉电极 %s 根（共 %s 根），绑定主方块：%s",
+  "chat.arcfurnaceport.unbound": "没有找到电弧炉，请把输入口贴在电弧炉结构旁边",
+  "chat.arcfurnaceport.no_ie": "没有检测到沉浸工程（Immersive Engineering）"
+}
