@@ -106,6 +106,24 @@ IE 的电弧炉有 3 个电极格（物品栏 23/24/25），但这三格**没有
 - 缓冲区 3 格 × 16 根
 - 空手右键显示状态
 
+## Credits & Attribution
+
+This is an **unofficial addon** for **Immersive Engineering** by BluSunrize and Damien A.W. Hazard.
+
+| | |
+|---|---|
+| Original project | https://www.curseforge.com/minecraft/mc-mods/immersive-engineering |
+| Original source | https://github.com/BluSunrize/ImmersiveEngineering |
+| Original license | Blu's License of Common Sense |
+
+This project does **not** contain, copy or redistribute any code, texture, model or other
+asset from Immersive Engineering. It only references IE's public Java API at runtime
+(`ArcFurnaceLogic.State`, `MultiblockBlockEntityMaster`) and registers one new block whose
+assets were created specifically for this project.
+
+Nothing in Immersive Engineering is modified, patched or overwritten. Removing this mod
+leaves IE completely unchanged. It is an addon, not a fork.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
